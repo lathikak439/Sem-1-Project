@@ -1,3 +1,0 @@
-# Team
-
-Project name: ____
